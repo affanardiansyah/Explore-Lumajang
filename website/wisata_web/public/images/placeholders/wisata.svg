@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder gambar wisata</title>
+  <desc id="desc">Ilustrasi sederhana gunung dan matahari sebagai gambar default wisata.</desc>
+  <rect width="900" height="520" fill="#eef5f1"/>
+  <circle cx="690" cy="135" r="58" fill="#f6c453"/>
+  <path d="M0 385 210 170l145 145 94-98 250 168H0Z" fill="#83b692"/>
+  <path d="M168 385 382 142l140 168 82-72 296 147H168Z" fill="#4f8d66"/>
+  <path d="M0 402h900v118H0z" fill="#d7eadf"/>
+  <path d="M72 432c128-38 252-38 374 0s250 38 382 0" fill="none" stroke="#b7d9c3" stroke-width="18" stroke-linecap="round"/>
+  <text x="450" y="474" fill="#4f6f5a" font-family="Arial, sans-serif" font-size="30" text-anchor="middle">Gambar wisata belum tersedia</text>
+</svg>

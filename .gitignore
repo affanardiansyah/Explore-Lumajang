@@ -1,0 +1,23 @@
+.DS_Store
+Thumbs.db
+
+# Flutter/Dart local state
+**/.dart_tool_old/
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# IDE and local machine files
+**/.idea/
+**/*.iml
+
+# Laravel/runtime local state
+**/.env
+**/.phpunit.result.cache
+**/vendor/
+**/node_modules/
+**/storage/logs/*.log
+**/storage/framework/views/*.php
+**/database/*.sqlite*
+**/wisata_lmj
