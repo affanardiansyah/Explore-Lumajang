@@ -1,5 +1,5 @@
 class ApiConfig {
-  static const String host = '192.168.1.10';
+  static const String host = '192.168.1.36';
   static const String port = '8000';
 
   static String get baseUrl {
